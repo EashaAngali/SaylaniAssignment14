@@ -9,3 +9,4 @@ alert("Welcome to JS Land...");
 alert("Happy Coding");
 // Question 6:
 alert("welcome to glam beauty:");
+// question 7 is in the html file
